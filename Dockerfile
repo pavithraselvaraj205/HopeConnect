@@ -14,7 +14,7 @@ FROM eclipse-temurin:21-jre-alpine
 WORKDIR /app
 
 # Copy the generated jar from Stage 1
-COPY --from=build /app/backend/target/hopeconnect-0.0.1-SNAPSHOT.jar app.jar
+COPY --from=build /app/backend/target/hopeconnect-backend-0.0.1-SNAPSHOT.jar app.jar
 
 # Expose port 8080
 EXPOSE 8080
